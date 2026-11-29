@@ -9,5 +9,5 @@ package {
 
 runtime_resource_overlay {
     name: "NcmTetheringOverlay",
-    vendor: true,
+    product_specific: true,
 }

@@ -44,6 +44,6 @@ allow system_server eos_integrity_data_file:dir create_dir_perms;
 allow system_server eos_integrity_data_file:file create_file_perms;
 set_prop(system_server, pif_prop)
 
-# ExpressiveOS user-configurable system & emoji properties
-get_prop(system_server, eos_system_prop)
+# ExpressiveOS user-configurable system & emoji properties (set_prop needed for persist.sys.power_mode_perf)
+set_prop(system_server, eos_system_prop)
 get_prop(system_server, eos_emoji_prop)
