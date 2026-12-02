@@ -1,6 +1,6 @@
 # ExpressiveOS 2.0
 
-Built on Android 17 (CP2A) with full Material 3 Expressive design cohesion.
+Built on Android 17 (CP4A) with full Material 3 Expressive design cohesion.
 
 ## Highlights
 
