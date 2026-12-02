@@ -19,6 +19,9 @@ ro.expressiveos.build.version                         u:object_r:custom_version_
 ro.expressiveos.build.type                            u:object_r:custom_version_prop:s0
 ro.expressiveos.device                                u:object_r:custom_version_prop:s0
 
+# ExpressiveOS debug toggle (isolated from system_app/platform_app; never falls back to system_prop)
+persist.sys.expressiveos.debug_enabled                u:object_r:eos_debug_prop:s0 exact string
+
 # ExpressiveOS user-configurable system properties
 # NOTE: persist.sys.expressiveos.launcher is exact-matched so persist.sys.expressiveos.debug_enabled
 # remains isolated from system_app/platform_app.
@@ -26,6 +29,7 @@ persist.columbus.use_ap_sensor                        u:object_r:eos_system_prop
 persist.sys.compact_heads_up_notification.always_show u:object_r:eos_system_prop:s0 exact string
 persist.sys.expressiveos.launcher                     u:object_r:eos_system_prop:s0 exact string
 persist.sys.pairip.activity.block                     u:object_r:eos_system_prop:s0 exact string
+persist.sys.power_mode_perf                           u:object_r:eos_system_prop:s0 exact string
 persist.sys.touchboost_enable                         u:object_r:eos_system_prop:s0 exact string
 persist.sys.wallpaper.                                u:object_r:eos_system_prop:s0
 
