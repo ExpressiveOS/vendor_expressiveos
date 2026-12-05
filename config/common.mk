@@ -69,10 +69,13 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.gwfcactivation.disabled_carriers=1492 \
     ro.carriersetup.vzw_consent_page=true
 
-# Core AOSP user apps otherwise provided by vendor/gms (Gboard, Google Calendar)
+# Core AOSP user apps & sysconfig otherwise provided by vendor/gms (Gboard, Google Calendar, Google Messages)
 PRODUCT_PACKAGES += \
     Calendar \
-    LatinIME
+    LatinIME \
+    messaging \
+    initial-package-stopped-states-aosp.xml \
+    preinstalled-packages-platform-aosp-product.xml
 
 ifeq ($(WITH_MICROG),true)
 $(call inherit-product-if-exists, vendor/microg/microg.mk)
