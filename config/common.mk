@@ -45,6 +45,9 @@ PRODUCT_PACKAGES += \
 
 $(call inherit-product, vendor/pixel-style/config/common.mk)
 
+PRODUCT_PACKAGE_OVERLAYS += \
+    vendor/expressiveos/overlay/gms
+
 TARGET_INCLUDE_MOSEY ?= false
 TARGET_USES_MOSEY_NOPAUTH ?= false
 ifeq ($(TARGET_INCLUDE_MOSEY),true)
@@ -55,10 +58,10 @@ $(call inherit-product, vendor/gms-mosey/mosey/mosey-vendor.mk)
 endif
 endif
 else
-# Non-GMS (Vanilla / microG) builds still ship Pixel audio/vibration assets
-# (matching ro.config.ringtone/notification_sound/alarm_alert below), default
-# gesture navigation without the GMS-only gxoverlay_gms overlay, and Pixel
-# WfcActivation/CarrierSetup properties.
+# Non-GMS (Vanilla / microG) builds still ship Pixel UI audio/vibration assets,
+# default gesture navigation without the GMS-only gxoverlay_gms overlay, and
+# Pixel WfcActivation/CarrierSetup properties (SoundPicker-tagged Pixel tones
+# remain gated behind WITH_GMS=true in vendor/pixel-style/config/audio.mk).
 $(call inherit-product, vendor/pixel-style/config/audio.mk)
 $(call inherit-product, vendor/pixel-style/config/vibration.mk)
 
@@ -257,10 +260,17 @@ endif
 $(call inherit-product-if-exists, frameworks/base/data/sounds/AudioPackage14.mk)
 include vendor/expressiveos/config/aosp_audio.mk
 
+ifeq ($(WITH_GMS),true)
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.config.notification_sound=Kernel.ogg \
     ro.config.alarm_alert=Fresh_morning.ogg \
     ro.config.ringtone=The_next_adventure.ogg
+else
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.config.notification_sound=Argon.ogg \
+    ro.config.alarm_alert=Hassium.ogg \
+    ro.config.ringtone=Orion.ogg
+endif
 
 # 9. Overlays, VINTF compatibility matrix, version
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += \
