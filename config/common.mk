@@ -4,6 +4,13 @@
 #
 # Single lean ExpressiveOS 2.0 product makefile (pure AOSP base).
 
+# 0. GMS / microG / Vanilla selection (normalized before extras/vendor hooks)
+WITH_MICROG ?= false
+ifeq ($(WITH_MICROG),true)
+WITH_GMS := false
+endif
+WITH_GMS ?= true
+
 # 1. Kit staging hook (bootanimation, wallpapers, Expressive Launcher, ViPER4Android)
 $(call inherit-product-if-exists, vendor/extra/product.mk)
 PRODUCT_PACKAGES += bootanimation.zip
@@ -20,13 +27,7 @@ PRODUCT_SOURCE_ROOT_DIRS += -kernel/platform
 PRODUCT_SOURCE_ROOT_DIRS += -prebuilts/misc/protobuf_vendorcompat
 -include $(sort $(wildcard vendor/*/*/exclude-bp.mk))
 
-# 3. GMS / microG / Vanilla selection
-WITH_MICROG ?= false
-ifeq ($(WITH_MICROG),true)
-WITH_GMS := false
-endif
-WITH_GMS ?= true
-
+# 3. GMS / microG / Vanilla packages & assets
 ifeq ($(WITH_GMS),true)
 WITH_GMS_COMMS_SUITE := true
 
@@ -67,6 +68,11 @@ PRODUCT_PROPERTY_OVERRIDES += \
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.gwfcactivation.disabled_carriers=1492 \
     ro.carriersetup.vzw_consent_page=true
+
+# Core AOSP user apps otherwise provided by vendor/gms (Gboard, Google Calendar)
+PRODUCT_PACKAGES += \
+    Calendar \
+    LatinIME
 
 ifeq ($(WITH_MICROG),true)
 $(call inherit-product-if-exists, vendor/microg/microg.mk)
