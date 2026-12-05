@@ -17,7 +17,9 @@ endif
 # ExpressiveOS's own version, shown in the zip name, Settings, and Updater.
 EXPRESSIVE_VERSION := 2.0
 
-ifeq ($(WITH_GMS),true)
+ifeq ($(WITH_MICROG),true)
+EXPRESSIVE_MODVERSION := $(EXPRESSIVE_VERSION)-microG
+else ifeq ($(WITH_GMS),true)
 EXPRESSIVE_MODVERSION := $(EXPRESSIVE_VERSION)
 else
 EXPRESSIVE_MODVERSION := $(EXPRESSIVE_VERSION)-Vanilla

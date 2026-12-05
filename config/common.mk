@@ -20,8 +20,13 @@ PRODUCT_SOURCE_ROOT_DIRS += -kernel/platform
 PRODUCT_SOURCE_ROOT_DIRS += -prebuilts/misc/protobuf_vendorcompat
 -include $(sort $(wildcard vendor/*/*/exclude-bp.mk))
 
-# 3. GMS & Pixel experience (always shipped on ExpressiveOS)
+# 3. GMS / microG / Vanilla selection
+WITH_MICROG ?= false
+ifeq ($(WITH_MICROG),true)
+WITH_GMS := false
+endif
 WITH_GMS ?= true
+
 ifeq ($(WITH_GMS),true)
 WITH_GMS_COMMS_SUITE := true
 
@@ -48,11 +53,30 @@ else
 $(call inherit-product, vendor/gms-mosey/mosey/mosey-vendor.mk)
 endif
 endif
+else
+# Non-GMS (Vanilla / microG) builds still ship Pixel audio/vibration assets
+# (matching ro.config.ringtone/notification_sound/alarm_alert below), default
+# gesture navigation without the GMS-only gxoverlay_gms overlay, and Pixel
+# WfcActivation/CarrierSetup properties.
+$(call inherit-product, vendor/pixel-style/config/audio.mk)
+$(call inherit-product, vendor/pixel-style/config/vibration.mk)
 
-# Don't dexpreopt prebuilts (for GMS)
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.boot.vendor.overlay.theme=com.android.internal.systemui.navbar.gestural
+
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.gwfcactivation.disabled_carriers=1492 \
+    ro.carriersetup.vzw_consent_page=true
+
+ifeq ($(WITH_MICROG),true)
+$(call inherit-product-if-exists, vendor/microg/microg.mk)
+$(call inherit-product-if-exists, vendor/partner_gms/products/gms.mk)
+endif
+endif
+
+# Don't dexpreopt prebuilts (needed for GMS, microG, and Pixel vendor prebuilt APKs)
 DONT_DEXPREOPT_PREBUILTS := true
 RELAX_USES_LIBRARY_CHECK := true
-endif
 
 # 4. ExpressiveOS packages
 PRODUCT_PACKAGES += \
