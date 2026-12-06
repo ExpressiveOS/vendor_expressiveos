@@ -1,0 +1,5 @@
+# Suppress vendor init/daemon probes across built and prebuilt vendor images:
+# - insmod-sh modprobe keyring write probe (b/433610447)
+# - rfsd unset vendor_cbd_prop read probe (b/412237886)
+dontaudit { domain -coredomain } self:key write;
+dontaudit { domain -coredomain } vendor_property_type:file r_file_perms;

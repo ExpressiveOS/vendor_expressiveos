@@ -1,0 +1,2 @@
+# Suppress vendor Wi-Fi HAL probes on unset persist_vendor_debug_wifi_prop
+dontaudit hal_wifi_server persist_vendor_debug_wifi_prop:file r_file_perms;

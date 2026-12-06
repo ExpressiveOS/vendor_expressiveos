@@ -1,2 +1,5 @@
 # SystemFonts reads persist.sys.ax_emoji_style in app processes
 get_prop(appdomain, eos_emoji_prop)
+
+# Suppress benign app probes on unlabeled default_prop (e.g. b/509739439)
+dontaudit appdomain default_prop:file r_file_perms;

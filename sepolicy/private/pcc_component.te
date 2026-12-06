@@ -1,0 +1,2 @@
+# Suppress Private Compute Core /proc/version probes (matching gmscore_app.te & priv_app_all.te)
+dontaudit pcc_component proc_version:file r_file_perms;
