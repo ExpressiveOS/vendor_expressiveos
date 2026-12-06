@@ -1,0 +1,2 @@
+# Allow cameraserver to read cgroup v2 hierarchy (e.g. cgroup.subtree_control)
+r_dir_file(cameraserver, cgroup_v2)
