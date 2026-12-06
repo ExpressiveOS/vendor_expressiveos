@@ -1,0 +1,3 @@
+# Allow art_exec (running in artd before transition) to read cgroup.subtree_control
+# when libprocessgroup applies task profiles.
+r_dir_file(artd, cgroup_v2)

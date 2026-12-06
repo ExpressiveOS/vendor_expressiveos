@@ -1,1 +1,4 @@
 allow untrusted_app_all theme_engine_service:service_manager find;
+
+# Suppress Bionic linker64 search probes on /data/local/tests (matching runas_app.te).
+dontaudit untrusted_app_all shell_test_data_file:dir search;
