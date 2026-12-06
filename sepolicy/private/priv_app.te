@@ -3,3 +3,6 @@ allow priv_app lmo_freeform_service:service_manager find;
 allow priv_app proc_filesystems:file r_file_perms;
 
 dontaudit { priv_app priv_app_36 } servicemanager:service_manager list;
+
+# Suppress privileged GApps (e.g. Scone) probes on internal vendor radio properties
+dontaudit priv_app_all vendor_property_type:file r_file_perms;

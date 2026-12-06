@@ -1,0 +1,2 @@
+# Suppress Face HAL probes on unlabeled default_prop (b/487489667)
+dontaudit hal_face_server default_prop:file r_file_perms;

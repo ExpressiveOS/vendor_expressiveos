@@ -1,0 +1,2 @@
+# Suppress isolated_app setattr probes on inherited app_data_file fds (e.g. Chrome model-info.pb)
+dontaudit isolated_app_all app_data_file:file setattr;

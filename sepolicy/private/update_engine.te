@@ -4,3 +4,6 @@ binder_call(update_engine, updater_app)
 # Read updates from storage data
 r_dir_file(update_engine, mnt_user_file)
 r_dir_file(update_engine, storage_file)
+
+# Allow libprocessgroup in update_engine to read cgroup.subtree_control
+r_dir_file(update_engine, cgroup_v2)

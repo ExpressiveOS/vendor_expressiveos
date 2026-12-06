@@ -2,3 +2,7 @@ allow untrusted_app_all theme_engine_service:service_manager find;
 
 # Suppress Bionic linker64 search probes on /data/local/tests (matching runas_app.te).
 dontaudit untrusted_app_all shell_test_data_file:dir search;
+
+# Suppress untrusted app /proc/version and restricted netlink_route_socket bind probes.
+dontaudit untrusted_app_all proc_version:file r_file_perms;
+dontaudit untrusted_app_all self:netlink_route_socket bind;

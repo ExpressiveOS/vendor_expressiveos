@@ -1,0 +1,2 @@
+# Suppress Binder fd path search probes when GMS passes privapp_data_file descriptors to bluetooth
+dontaudit bluetooth privapp_data_file:dir search;

@@ -1,0 +1,3 @@
+# Suppress early kdevtmpfs devtmpfs node creation and krfcommd net_bind_service audit spam (b/433610226)
+dontaudit kernel device:dir { write add_name remove_name };
+dontaudit kernel self:capability net_bind_service;
