@@ -1,0 +1,2 @@
+# Suppress vendor DRM HAL (Widevine) linker/runtime probes on /data/dalvik-cache.
+dontaudit hal_drm_server dalvikcache_data_file:dir search;

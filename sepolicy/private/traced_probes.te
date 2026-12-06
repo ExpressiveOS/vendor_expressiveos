@@ -1,0 +1,4 @@
+# Suppress tracefs debug event enumeration denials on user builds (matching
+# system/sepolicy/private/traced_probes.te userdebug_or_eng boundary).
+dontaudit traced_probes debugfs_tracing_debug:dir r_dir_perms;
+dontaudit traced_probes debugfs_tracing_debug:file r_file_perms;
