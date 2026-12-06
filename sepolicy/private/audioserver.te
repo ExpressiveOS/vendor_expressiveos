@@ -1,0 +1,2 @@
+# Allow audioserver to read cgroup v2 hierarchy (e.g. cgroup.subtree_control)
+r_dir_file(audioserver, cgroup_v2)
