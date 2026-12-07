@@ -68,6 +68,10 @@ $(call inherit-product, vendor/pixel-style/config/vibration.mk)
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.boot.vendor.overlay.theme=com.android.internal.systemui.navbar.gestural
 
+# Non-GMS resource overlays (Quick Settings without the Cast and Wallet tiles)
+PRODUCT_PACKAGE_OVERLAYS += \
+    vendor/expressiveos/overlay/vanilla
+
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.gwfcactivation.disabled_carriers=1492 \
     ro.carriersetup.vzw_consent_page=true
