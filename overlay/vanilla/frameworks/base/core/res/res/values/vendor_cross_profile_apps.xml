@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 ExpressiveOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Non-GMS builds: let a user-installed microG ask for cross-profile access
+         in any work profile. Apps on this list need no consent from the profile's
+         admin, but the user still has to allow it in Settings. Without it, the
+         request is only offered when the admin has allowlisted the package, which
+         a company's device management will not do for microG. -->
+    <string-array translatable="false" name="vendor_cross_profile_apps">
+        <item>com.google.android.gms</item>
+        <item>com.android.vending</item>
+    </string-array>
+</resources>
