@@ -1,0 +1,33 @@
+//
+// Copyright (C) 2026 ExpressiveOS
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// org.lineageos.lib.phone, the one library LineageOS's Dialer needs from
+// lineage-sdk. The sources are unmodified copies from LineageOS lineage-24.0:
+//   src/      android_lineage-sdk     lib/src/java/org/lineageos/lib/phone/
+//   SpnInfo.xsd, schema/   android_vendor_lineage  spn/
+// The data file it reads (/product/etc/sensitive_pn.xml) is the sensitive_pn.xml
+// module in prebuilt/common.
+
+filegroup {
+    name: "spn-schema",
+    srcs: ["SpnInfo.xsd"],
+}
+
+xsd_config {
+    name: "spn-info",
+    srcs: [":spn-schema"],
+    api_dir: "schema",
+    package_name: "org.lineageos.lib.phone.spn",
+}
+
+java_library {
+    name: "org.lineageos.lib.phone",
+    sdk_version: "current",
+    static_libs: ["libphonenumber"],
+    srcs: [
+        "src/**/*.java",
+        ":spn-info",
+    ],
+}
