@@ -72,6 +72,10 @@ PRODUCT_PROPERTY_OVERRIDES += \
 PRODUCT_PACKAGE_OVERLAYS += \
     vendor/expressiveos/overlay/vanilla
 
+# Non-GMS update feed: outranks the per-device UpdaterOverlay<Device>
+PRODUCT_PACKAGES += \
+    UpdaterOverlayVanilla
+
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.gwfcactivation.disabled_carriers=1492 \
     ro.carriersetup.vzw_consent_page=true
