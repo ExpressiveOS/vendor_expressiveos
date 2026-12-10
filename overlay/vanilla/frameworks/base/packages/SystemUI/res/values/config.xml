@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 ExpressiveOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Non-GMS builds: no Cast tile (casting needs Google Play services) and no
+         Wallet tile in the default sets (Google Wallet is absent). AOSP's lists
+         (SystemUI res/values/config.xml) with those removed; keep them in step
+         when AOSP's change. Wallet stays in the stock list so users can add it. -->
+    <string name="quick_settings_tiles_default" translatable="false">
+        internet,bt,dnd,flashlight,airplane,rotation,alarm,controls,screenrecord,battery
+    </string>
+
+    <string name="quick_settings_tiles_default_split" translatable="false">
+        wifi,bt,cell,dnd,airplane,rotation,flashlight,battery,alarm,controls,screenrecord
+    </string>
+
+    <string name="quick_settings_tiles_stock" translatable="false">
+        internet,wifi,bt,flashlight,dnd,modes_dnd,alarm,airplane,nfc,controls,wallet,rotation,battery,screenrecord,mictoggle,cameratoggle,location,hotspot,inversion,saver,dark,work,night,reverse,reduce_brightness,qr_code_scanner,onehanded,color_correction,font_scaling,record_issue,hearing_devices,notes,desktopeffects,cell,battery_charging,ime,wireless_connected_displays,camera,ambient_display
+    </string>
+</resources>
