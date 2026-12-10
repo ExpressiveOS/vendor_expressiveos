@@ -76,9 +76,18 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.gwfcactivation.disabled_carriers=1492 \
     ro.carriersetup.vzw_consent_page=true
 
-# Core AOSP user apps & sysconfig otherwise provided by vendor/gms (Gboard, Google Calendar, Google Messages)
+# Core user apps & sysconfig otherwise provided by vendor/gms (Gboard, Google Calendar,
+# Google Messages, Chrome, Photos) or by the device's GMS blobs (Google Camera).
+# LineageOS's maintained apps: Aperture (camera), Camelot (PDF viewer), Etar
+# (calendar), ExactCalculator, Glimpse (gallery), Jelly (browser), and its forks of
+# the keyboard and Messaging at the AOSP paths.
 PRODUCT_PACKAGES += \
-    Calendar \
+    Aperture \
+    Camelot \
+    Etar \
+    ExactCalculator \
+    Glimpse \
+    Jelly \
     LatinIME \
     messaging \
     initial-package-stopped-states-aosp.xml \
