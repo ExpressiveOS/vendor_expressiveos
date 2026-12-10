@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 ExpressiveOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.expressiveos.updater.overlay.vanilla">
+
+    <!-- Priority above the per-device UpdaterOverlay<Device> (default 0), so the
+         non-GMS feed wins on every device. -->
+    <overlay
+        android:isStatic="true"
+        android:priority="100"
+        android:targetPackage="org.expressiveos.updater" />
+</manifest>
