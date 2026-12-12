@@ -145,7 +145,8 @@ PRODUCT_COPY_FILES += \
 
 # Cloned app exemption
 PRODUCT_COPY_FILES += \
-    vendor/expressiveos/prebuilt/common/etc/sysconfig/preinstalled-packages-platform-expressiveos-product.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/preinstalled-packages-platform-expressiveos-product.xml
+    vendor/expressiveos/prebuilt/common/etc/sysconfig/preinstalled-packages-platform-expressiveos-product.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/preinstalled-packages-platform-expressiveos-product.xml \
+    vendor/expressiveos/prebuilt/common/etc/sysconfig/eos_contextual_search.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/eos_contextual_search.xml
 
 # 5. Core system/product properties
 PRODUCT_BRAND ?= ExpressiveOS
