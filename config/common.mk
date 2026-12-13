@@ -95,6 +95,7 @@ PRODUCT_PACKAGES += \
     Glimpse \
     Jelly \
     LatinIME \
+    LineageSetupWizard \
     Seedvault \
     messaging \
     initial-package-stopped-states-aosp.xml \
