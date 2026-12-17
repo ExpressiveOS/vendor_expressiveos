@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 ExpressiveOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Non-GMS builds have their own maintainer, update feed and changelogs. -->
+    <string name="build_maintainer_summary" translatable="false">mjevange</string>
+    <string name="build_maintainer_donate_url" translatable="false">""</string>
+    <string name="changelog_url" translatable="false">https://raw.githubusercontent.com/denson9874/expressiveos_ota/main/changelogs/v2-vanilla/%1$s.txt</string>
+    <string name="model_ota_builds_url" translatable="false">https://raw.githubusercontent.com/denson9874/expressiveos_ota/%1$s/builds/v2-vanilla/%2$s.json</string>
+</resources>

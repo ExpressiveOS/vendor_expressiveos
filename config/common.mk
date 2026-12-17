@@ -72,8 +72,9 @@ PRODUCT_PROPERTY_OVERRIDES += \
 PRODUCT_PACKAGE_OVERLAYS += \
     vendor/expressiveos/overlay/vanilla
 
-# Non-GMS update feed: outranks the per-device UpdaterOverlay<Device>
+# Non-GMS update feed, changelog and maintainer: outrank the per-device values
 PRODUCT_PACKAGES += \
+    SettingsOverlayVanilla \
     UpdaterOverlayVanilla
 
 PRODUCT_PRODUCT_PROPERTIES += \
