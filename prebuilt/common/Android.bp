@@ -19,5 +19,8 @@ prebuilt_etc_xml {
 prebuilt_etc {
     name: "Changelog.txt",
     product_specific: true,
-    src: "etc/Changelog.txt",
+    src: select(soong_config_variable("expressiveos", "changelog"), {
+        "vanilla": "etc/Changelog-Vanilla.txt",
+        default: "etc/Changelog.txt",
+    }),
 }
