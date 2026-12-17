@@ -1,0 +1,16 @@
+# ExpressiveOS 2.0 Vanilla
+
+ExpressiveOS 2.0 without Google apps or Google Play services, built on Android 17 (CP4A).
+
+## Highlights
+
+- **A complete phone without Google apps:** Phone, Contacts, Messaging, Browser, Camera, Gallery, Calendar, Clock, Calculator, PDF viewer, Files and keyboard are included, along with a screenshot editor and built-in backup.
+- **microG, if you want it:** Not included, but the system is ready for it. Install it yourself as a normal app, no root needed.
+- **Material 3 Expressive System-Wide:** One design across Quick Settings, Settings, Expressive Studio and Expressive Launcher, with Expressive Pro included.
+- **Flashlight from the power button:** With the screen off, hold power to switch the flashlight on or off.
+- **Always-on display schedule:** Choose when the always-on display is shown.
+- **Gesture pill and keyboard space:** Hide the gesture pill and the space under the keyboard with two switches in the gesture navigation settings.
+- **Its own updates:** Vanilla has its own update channel and signing keys, so the Updater only offers Vanilla builds.
+- **Calls and carriers:** eSIM, VoLTE, hotspot and call recording, and Wi-Fi calling on Verizon's network.
+- **Its own setup wizard:** Set up the phone without an account, and restore a backup on the way.
+- **Fixes:** Settings search keeps working after updates, the lock screen's unlock button is cleanly round, and the Quick Settings panels blur what is behind them from the first start.
