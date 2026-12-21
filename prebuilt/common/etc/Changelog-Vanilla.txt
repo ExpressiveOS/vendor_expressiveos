@@ -1,16 +1,19 @@
-# ExpressiveOS 2.0 Vanilla
+# ExpressiveOS 2.0.1 Vanilla
 
-ExpressiveOS 2.0 without Google apps or Google Play services, built on Android 17 (CP4A).
+ExpressiveOS without Google apps or Google Play services, built on Android 17 (CP4A).
 
-## Highlights
+## New in 2.0.1
 
-- **A complete phone without Google apps:** Phone, Contacts, Messaging, Browser, Camera, Gallery, Calendar, Clock, Calculator, PDF viewer, Files and keyboard are included, along with a screenshot editor and built-in backup.
+- **Frosted & Liquid Glass:** Keep the opaque Solid look, or switch to Frosted or Liquid Glass across Quick Settings, notifications and system dialogs. Expressive Studio → Themes → Glass.
+- **Quick Settings Studio:** Switch between the Expressive, Liquid Glass, Bento and Soft Tonal looks, and make any tile larger.
+- **Pie Controls:** An optional radial navigation wheel from the screen edge.
+- **What's New tour:** Try the new looks after an update, or any time from Expressive Studio.
+- **Expressive Launcher 5.3.0** and **Wild Kernels r24** with BakaSU v1.0.0.
+- **Fixes:** Notification count, colored icons and Bluetooth battery in the status bar; ringtones on eSIM; Pocket Mode; the Show app names switch; Floating Sidebar and Game Space.
+
+## Everything in Vanilla
+
+- **A complete phone without Google apps:** Phone, Contacts, Messaging, Browser, Camera, Gallery, Calendar, Clock, Calculator, PDF viewer, Files and keyboard, a screenshot editor and built-in backup.
 - **microG, if you want it:** Not included, but the system is ready for it. Install it yourself as a normal app, no root needed.
-- **Material 3 Expressive System-Wide:** One design across Quick Settings, Settings, Expressive Studio and Expressive Launcher, with Expressive Pro included.
-- **Flashlight from the power button:** With the screen off, hold power to switch the flashlight on or off.
-- **Always-on display schedule:** Choose when the always-on display is shown.
-- **Gesture pill and keyboard space:** Hide the gesture pill and the space under the keyboard with two switches in the gesture navigation settings.
-- **Its own updates:** Vanilla has its own update channel and signing keys, so the Updater only offers Vanilla builds.
-- **Calls and carriers:** eSIM, VoLTE, hotspot and call recording, and Wi-Fi calling on Verizon's network.
-- **Its own setup wizard:** Set up the phone without an account, and restore a backup on the way.
-- **Fixes:** Settings search keeps working after updates, the lock screen's unlock button is cleanly round, and the Quick Settings panels blur what is behind them from the first start.
+- **Its own updates:** Vanilla has its own update channel and signing keys.
+- **Calls and carriers:** eSIM, VoLTE, hotspot, call recording, and Wi-Fi calling on Verizon's network.
