@@ -15,7 +15,7 @@ $(error EXPRESSIVE_BUILD_TYPE must be Official or Unofficial. Current value: $(E
 endif
 
 # ExpressiveOS's own version, shown in the zip name, Settings, and Updater.
-EXPRESSIVE_VERSION := 2.0.1
+EXPRESSIVE_VERSION := 2.0.2
 
 ifeq ($(WITH_MICROG),true)
 EXPRESSIVE_MODVERSION := $(EXPRESSIVE_VERSION)-microG
