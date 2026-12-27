@@ -34,7 +34,5 @@ allow platform_app sysfs_zram:file r_file_perms;
 allow platform_app bootanim_system_prop:property_service set;
 get_prop(platform_app, eos_system_prop)
 
-# Sandbox
+# Sandbox (Binder queries only; com.android.axion.sandbox runs in system_app)
 allow platform_app ax_sandbox_service:service_manager find;
-allow platform_app ax_sandbox_vault_file:dir create_dir_perms;
-allow platform_app ax_sandbox_vault_file:file create_file_perms;

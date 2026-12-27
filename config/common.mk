@@ -186,9 +186,16 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.control_privapp_permissions=enforce \
     net.tethering.noprovisioning=true \
     ro.support_one_handed_mode?=true \
-    ro.boot.wificountrycode?=00 \
     dalvik.vm.systemuicompilerfilter=speed \
     media.recorder.show_manufacturer_and_model=true
+
+# Opt-in fallback Wi-Fi country code for non-Pixel/generic targets that lack
+# bootloader or driver/NVRAM country defaults; forcing 00 globally breaks
+# no-SIM Bridged AP on Pixel targets.
+ifneq ($(TARGET_DEFAULT_WIFI_COUNTRY_CODE),)
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.boot.wificountrycode?=$(TARGET_DEFAULT_WIFI_COUNTRY_CODE)
+endif
 
 ifneq ($(TARGET_BUILD_VARIANT),user)
 PRODUCT_PRODUCT_PROPERTIES += \
