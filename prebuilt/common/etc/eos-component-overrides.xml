@@ -43,7 +43,6 @@
         <component class=".update.SystemUpdateService.ActiveReceiver" enabled="false" />
         <component class=".update.SystemUpdateService.Receiver" enabled="false" />
         <component class=".update.SystemUpdateService.SecretCodeReceiver" enabled="false" />
-        <component class=".update.control.NotificationControl" enabled="false" />
     </component-override>
 
     <component-override package="com.google.android.setupwizard">

@@ -1,0 +1,3 @@
+# Allow libprocessgroup in snapuserd to read cgroup.subtree_control
+# when applying task profiles (e.g. CPUSET_SP_BACKGROUND).
+r_dir_file(snapuserd, cgroup_v2)

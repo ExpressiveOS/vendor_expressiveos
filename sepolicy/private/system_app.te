@@ -25,6 +25,6 @@ set_prop(system_app, bootanim_system_prop)
 # GameSpace process group (AOSP system_app.te already grants cgroup:file w_file_perms)
 allow system_app cgroup:dir search;
 
-# Sandbox
+# Sandbox (com.android.axion.sandbox uses android.uid.system + seinfo=platform -> system_app)
 allow system_app ax_sandbox_vault_file:dir create_dir_perms;
 allow system_app ax_sandbox_vault_file:file create_file_perms;
