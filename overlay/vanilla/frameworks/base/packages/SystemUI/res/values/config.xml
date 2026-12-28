@@ -5,9 +5,12 @@
 -->
 <resources>
     <!-- Non-GMS builds: no Cast tile (casting needs Google Play services) and no
-         Wallet tile in the default sets (Google Wallet is absent). AOSP's lists
-         (SystemUI res/values/config.xml) with those removed; keep them in step
-         when AOSP's change. Wallet stays in the stock list so users can add it. -->
+         Wallet tile in the default sets (Google Wallet is absent). SystemUI's lists
+         (frameworks/base packages/SystemUI res/values/config.xml) with those removed.
+         Wallet stays in the stock list so users can add it.
+         quick_settings_tiles_stock is every tile SystemUI offers minus Cast: it replaces
+         SystemUI's list entirely, so a tile added there must be added here too, or it is
+         missing from Vanilla's tile editor. -->
     <string name="quick_settings_tiles_default" translatable="false">
         internet,bt,dnd,flashlight,airplane,rotation,alarm,controls,screenrecord,battery
     </string>
@@ -17,6 +20,6 @@
     </string>
 
     <string name="quick_settings_tiles_stock" translatable="false">
-        internet,wifi,bt,flashlight,dnd,modes_dnd,alarm,airplane,nfc,controls,wallet,rotation,battery,screenrecord,mictoggle,cameratoggle,location,hotspot,inversion,saver,dark,work,night,reverse,reduce_brightness,qr_code_scanner,onehanded,color_correction,font_scaling,record_issue,hearing_devices,notes,desktopeffects,cell,battery_charging,ime,wireless_connected_displays,camera,ambient_display
+        internet,wifi,bt,flashlight,dnd,modes_dnd,alarm,airplane,nfc,controls,wallet,rotation,battery,screenrecord,mictoggle,cameratoggle,location,hotspot,inversion,saver,dark,work,night,reverse,reduce_brightness,qr_code_scanner,onehanded,color_correction,font_scaling,record_issue,hearing_devices,notes,desktopeffects,cell,battery_charging,ime,wireless_connected_displays,camera,ambient_display,aod,caffeine,heads_up,powershare,extremecharging,sync,usb_tether,vpn,sound,dataswitch,volume_panel,locale,preferred_network,refresh_rate,compass,screenshot,dns,cpuinfo,fpsinfo,autobrightness,vpn_tethering,smart_pixels,onthego,weather,blur
     </string>
 </resources>
