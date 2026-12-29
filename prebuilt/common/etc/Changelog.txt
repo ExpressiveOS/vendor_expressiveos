@@ -1,6 +1,19 @@
-# ExpressiveOS 2.0
+# ExpressiveOS 2.0.3
 
 Built on Android 17 (CP4A) with full Material 3 Expressive design cohesion.
+
+## New in 2.0.3
+
+- **Status bar height:** Make the status bar thinner or taller (25–150%). Below 100% it can go thinner than the camera, and apps move up beside it. Expressive Studio → Status bar.
+- **Status bar padding:** Moving the clock and icons towards the edges no longer cuts them off on the home or lock screen, and the clock and icons stay aligned.
+- **HiLight for your apps (Pixel 10 series):** Light the ring on the back for notifications from chosen apps with custom colours and patterns or the app's own colour, reminders until you look, and quiet hours. Settings → System → HiLight.
+- **Double twist:** Twist the phone twice to open the camera or any action from the shake gesture list. Expressive Studio → Miscellaneous.
+- **Dual SIM:** Show one combined signal icon or one per SIM. Expressive Studio → Status bar.
+- **Liquid Glass:** A new "Prioritise readability" switch lets glass be as see-through as you like.
+- **Volume panel styles:** Five volume panel looks with live previews in Expressive Studio.
+- **Now Playing:** Fixed lock screen Now Playing visibility and added a Dynamic Bar Now Playing toggle in Expressive Studio → Miscellaneous → Dynamic Bar.
+- **Updates:** Updates now finish installing reliably with the screen off.
+- **Fixes:** Quick Settings no longer stops scrolling with music playing; charging bypass HAL re-enable, reboot reset, and Game Space fixes.
 
 ## Highlights
 
@@ -9,4 +22,4 @@ Built on Android 17 (CP4A) with full Material 3 Expressive design cohesion.
 - **Expressive Studio & Monet Tuning:** Default M3 Expressive palette with live chroma, hue, and tone controls, wallpaper-harmonized Studio tiles, and opt-in Holiday Themes.
 - **Status Bar Tap-to-Scroll-Top:** Universal scroll-to-top with 5-second jump-back undo across native lists, RecyclerView, WebView, and Jetpack Compose apps.
 - **Accessibility & Motion Polish:** WCAG 2.2 AA contrast, full 48dp touch targets, TalkBack state announcements, 200% font scaling, and complete reduced-motion support.
-- **Privacy, Audio & Play Integrity:** Built-in App Locker, Sandbox, Expressive Launcher with Quickstep support, and ViPER4Android RE audio processing.
+- **Privacy & Audio:** Built-in App Locker, Sandbox, Expressive Launcher with Quickstep support, and ViPER4Android RE audio processing.
