@@ -1,15 +1,25 @@
-# ExpressiveOS 2.0.1 Vanilla
+# ExpressiveOS 2.0.3 Vanilla
 
 ExpressiveOS without Google apps or Google Play services, built on Android 17 (CP4A).
 
-## New in 2.0.1
+## New in 2.0.3
 
-- **Frosted & Liquid Glass:** Keep the opaque Solid look, or switch to Frosted or Liquid Glass across Quick Settings, notifications and system dialogs. Expressive Studio → Themes → Glass.
-- **Quick Settings Studio:** Switch between the Expressive, Liquid Glass, Bento and Soft Tonal looks, and make any tile larger.
-- **Pie Controls:** An optional radial navigation wheel from the screen edge.
-- **What's New tour:** Try the new looks after an update, or any time from Expressive Studio.
-- **Expressive Launcher 5.3.0** and **Wild Kernels r24** with BakaSU v1.0.0.
-- **Fixes:** Notification count, colored icons and Bluetooth battery in the status bar; ringtones on eSIM; Pocket Mode; the Show app names switch; Floating Sidebar and Game Space.
+- **Status bar height:** Make the status bar thinner or taller (25–150%). Below 100% it can go thinner than the camera, and apps move up beside it. Expressive Studio → Status bar.
+- **Status bar padding:** Moving the clock and icons towards the edges no longer cuts them off, on the home and lock screen, and the clock and icons stay in line.
+- **HiLight for your apps:** Light the ring on the back for notifications from the apps you choose, with your own colour and pattern or the app's own colour, reminders until you look, and quiet hours. Settings → System → HiLight.
+- **Double twist:** Twist the phone twice to open the camera or any action from the shake gesture list. Expressive Studio → Miscellaneous.
+- **Dual SIM:** Show one combined signal icon or one per SIM. Expressive Studio → Status bar.
+- **Liquid Glass:** A new "Prioritise readability" switch lets glass be as see-through as you like.
+- **Volume panel styles:** Five volume panel looks with live previews.
+- **Updates:** Updates now finish installing with the screen off.
+- **Fixes:** Quick Settings no longer stops scrolling with music playing; charging bypass and Game Space fixes.
+
+## New in 2.0.2 Vanilla
+
+- **Quick Settings:** Caffeine and 25 other tiles are back.
+- **Setup:** A Pure Black option on the theme page.
+- **Browser:** A downloads screen, a warning before downloading a file twice, and large downloads that finish.
+- **Updated apps:** Calendar, Phone, Clock, Keyboard, Camera and Calculator.
 
 ## Everything in Vanilla
 
