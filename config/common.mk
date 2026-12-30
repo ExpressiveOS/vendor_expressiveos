@@ -88,8 +88,8 @@ PRODUCT_PRODUCT_PROPERTIES += \
 # Google Messages, Chrome, Photos) or by the device's GMS blobs (Google Camera).
 # LineageOS's maintained apps: Aperture (camera), Camelot (PDF viewer), Etar
 # (calendar), ExactCalculator, Glimpse (gallery), Jelly (browser), and its forks of
-# the keyboard and Messaging at the AOSP paths. Seedvault provides backup. Gallery2
-# (LineageOS's, no launcher entry) is only the photo editor behind screenshot Edit.
+# the keyboard and Messaging at the AOSP paths. Gallery2 (LineageOS's, no launcher
+# entry) is only the photo editor behind screenshot Edit.
 PRODUCT_PACKAGES += \
     Aperture \
     Camelot \
@@ -100,7 +100,6 @@ PRODUCT_PACKAGES += \
     Jelly \
     LatinIME \
     LineageSetupWizard \
-    Seedvault \
     messaging \
     initial-package-stopped-states-aosp.xml \
     preinstalled-packages-platform-aosp-product.xml
@@ -128,6 +127,7 @@ PRODUCT_PACKAGES += \
     LMOFreeformSidebar \
     OmniJaws \
     OmniStyle \
+    Seedvault \
     Stk \
     Updater
 
